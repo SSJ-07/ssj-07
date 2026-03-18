@@ -1,89 +1,98 @@
+<div align="center">
+
 # Sumedh Jadhav
 
-I build AI-powered systems that solve real-world problems — from accessibility tools to computer vision products.
+I build AI systems and products that people actually use.
 
 Computer Science @ UMass Amherst (CICS).  
-Focused on AI/ML, full-stack systems, and high-impact products.
+I build things that ship — AI, full-stack systems, and whatever the problem needs.
 
-Portfolio • LinkedIn • Email
+<br>
 
----
+LinkedIn
+GitHub
+Email
 
-## 🚀 What I’ve Built
+</div>
 
-### 🧠 SightScribe  
-AI lecture accessibility system for visually impaired learners  
-- Real-time slide detection using CLIP + OCR  
-- Voice assistant with Gemini + ElevenLabs  
-- Built with Flutter + FastAPI  
-- 🏆 HackUMass winner  
+<br>
 
----
+## 🚀 What I've Built
 
-### 🎥 ClipLink  
-Find products from Instagram Reels using AI  
-- Frame extraction + GPT-4o Vision  
-- Semantic matching with embeddings  
-- React + TypeScript + Flask backend  
+<table>
+<tr>
+<td width="150"><b>SightScribe</b></td>
+<td width="200">AI Accessibility System</td>
+<td>Real-time lecture assistant for visually impaired users using CLIP, OCR, Gemini, and ElevenLabs. Built with Flutter + FastAPI. HackUMass winner.</td>
+</tr>
+<tr>
+<td><b>ClipLink</b></td>
+<td>Computer Vision Platform</td>
+<td>Detects and retrieves products from Instagram Reels using GPT-4o Vision and embedding-based semantic search. Full-stack system with React + Flask.</td>
+</tr>
+<tr>
+<td><b>AgriPulse</b></td>
+<td>AI + Geospatial Platform</td>
+<td>Predicts crop yield and MSP using ML models and geospatial data. Includes a multilingual voice chatbot for farmers.</td>
+</tr>
+<tr>
+<td><b>CRM Dashboard</b></td>
+<td>Full-Stack System</td>
+<td>Internal analytics and student tracking system with Next.js, FastAPI, and Supabase. Real-time filtering and interaction tracking.</td>
+</tr>
+</table>
 
----
+<br>
 
-### 🌾 AgriPulse  
-AI-powered crop yield & MSP prediction platform  
-- Geospatial + ML forecasting  
-- Voice chatbot for farmers  
-- Focused on real-world deployment in India  
+## 🛠️ The Stack
 
----
+<div align="center">
 
-### 📊 CRM Dashboard (Undergraduation.com)  
-Internal analytics + student tracking system  
-- Next.js + FastAPI + Supabase  
-- Real-time interaction tracking + segmentation  
+Python
+TypeScript
+C
+SQL
 
----
+React
+Next.js
+Tailwind
 
-## 🛠️ Tech Stack
+FastAPI
+Flask
+Node.js
 
-Languages:  
-Python • TypeScript • C • SQL  
+PyTorch
+OpenAI
+CLIP
 
-AI/ML:  
-PyTorch • NumPy • Scikit-learn • OpenAI • CLIP  
+Docker
+Firebase
+Supabase
 
-Backend:  
-FastAPI • Flask • Node.js  
+</div>
 
-Frontend:  
-React • Next.js • Tailwind CSS  
-
-Infra & Tools:  
-Docker • Firebase • Supabase • Git  
-
----
+<br>
 
 ## 🎓 Education
 
-University of Massachusetts Amherst (CICS)  
-B.S. Computer Science  
+<table>
+<tr>
+<td width="50" align="center">🎓</td>
+<td><b>University of Massachusetts Amherst</b></td>
+<td>B.S. Computer Science</td>
+<td align="right">2025–2029</td>
+</tr>
+</table>
 
 ---
 
-## 🧠 What I Care About
+<div align="center">
 
-- Building AI that actually ships
-- Turning research ideas into real products
-- Clean architecture + scalable systems  
-- Solving problems in education, accessibility, and agriculture
+Build → Ship → Iterate.  
+Real systems. Real users. Real impact.
 
----
+<br>
 
-## ⚡ Currently
+Profile Views
 
-- Working on AI + systems projects  
-- Exploring ML + distributed systems  
-- Building toward top-tier internships  
-
----
-
-Build → Ship → Iterate.
+</div>
